@@ -1,8 +1,4 @@
-'use client'
-
-import { useRouter } from "next/navigation";
 import css from "./Home.module.css";
-import { useEffect } from "react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -24,13 +20,6 @@ export const metadata: Metadata = {
 }
 
 export default function NotFound() {
-    const router = useRouter();
-
-    useEffect(() => {
-        const timer = setTimeout(() => router.push("/"), 3000);
-        return () => clearTimeout(timer);
-    }, [router]);
-    
     return (
         <div>
             <h1 className={css.title}>
