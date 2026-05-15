@@ -3,7 +3,7 @@
 import css from "./NoteForm.module.css";
 import { useId } from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { useNoteDraftStore } from "@/types/noteStore";
+import { useNoteDraftStore } from "@/lib/store/noteStore";
 import { createNote, NewNote } from "@/lib/api";
 import { useRouter } from "next/navigation";
 import { Tags } from "@/types/note";;
