@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "NoteHub",
     description: "Manage your ideas, tasks, and notes efficiently.",
+    url: process.env.OG_URL || "https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app",
     images: [
       {
           url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',
@@ -38,8 +39,8 @@ export default function RootLayout({
   modal?: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${roboto}`}>
-      <body>
+    <html >
+      <body lang="en" className={roboto.variable}>
         <TanStackProvider>
           <Header/>
           <main>

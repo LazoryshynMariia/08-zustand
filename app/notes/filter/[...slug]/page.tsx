@@ -5,12 +5,13 @@ import {
   QueryClient,
 } from '@tanstack/react-query'
 import NotesClient from './Notes.client';
+import { Metadata } from 'next';
 
 interface NoteProps {
     params: Promise<{ slug: string[]}>
 }
 
-export  const generateMetadata = async({ params }: NoteProps) => {
+export  const generateMetadata = async({ params }: NoteProps): Promise<Metadata> => {
     const { slug } = await params;
     const tag = slug[0];
 
@@ -20,7 +21,7 @@ export  const generateMetadata = async({ params }: NoteProps) => {
         openGraph: {
             title: `${tag}`,
             description: `notes with the tag ${tag}`,
-            url: `process.env.OG_URL/notes/filter/${tag}` || `https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app/notes/filter/${tag}`,
+            url: `https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app/notes/filter/${tag}`,
             images: [
                 {
                     url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',

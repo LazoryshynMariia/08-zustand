@@ -5,12 +5,13 @@ import {
   dehydrate,
 } from "@tanstack/react-query";
 import NoteDetailsClient from "./NoteDetails.client";
+import { Metadata } from "next";
 
 interface Props {
     params: Promise<{id:string}>
 }
 
-export const generateMetadata = async ({ params }: Props) => {
+export const generateMetadata = async ({ params }: Props): Promise<Metadata> => {
   const { id } = await params;
   const note = await fetchNoteById(id);
 
@@ -20,7 +21,7 @@ export const generateMetadata = async ({ params }: Props) => {
     openGraph: {
     title: `${note.title}`,
     description: `It's your note ${note.title}`,
-    url: `process.env.OG_URL/notes/${note.id}` || `https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app/notes/${note.id}`,
+    url: `https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app/notes/${note.id}`,
     images: [
       {
           url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',
