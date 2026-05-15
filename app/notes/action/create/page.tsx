@@ -5,7 +5,7 @@ import { Metadata } from "next";
 
 const baseUrl =
   process.env.OG_URL ??
-  "https://07-routing-nextjs-8kbt1iemt-lazoryshynmariias-projects.vercel.app";
+  "https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app";
 
 export const metadata: Metadata = {
     title: "Create note",

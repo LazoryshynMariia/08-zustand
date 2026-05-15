@@ -20,7 +20,7 @@ export  const generateMetadata = async({ params }: NoteProps) => {
         openGraph: {
             title: `${tag}`,
             description: `notes with the tag ${tag}`,
-            url: `process.env.OG_URL/notes/filter/${tag}` || `https://07-routing-nextjs-8kbt1iemt-lazoryshynmariias-projects.vercel.app/notes/filter/${tag}`,
+            url: `process.env.OG_URL/notes/filter/${tag}` || `https://08-zustand-eey9cajz8-lazoryshynmariias-projects.vercel.app/notes/filter/${tag}`,
             images: [
                 {
                     url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',
